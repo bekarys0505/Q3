@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QAZION — Басты бет</title>
+  <link rel="stylesheet" href="css/style-index.css">
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+</head>
+<body>
+  <!-- Particles фон -->
+  <div id="particles-js"></div>
+
+  <!-- Бүйірлік меню -->
+  <aside class="sidebar">
+    <div class="menu-item" data-title="Басты бет" onclick="location.reload()">
+      <img src="assets/icons/home.svg" alt="Басты бет">
+      <span class="menu-text">Басты бет</span>
+    </div>
+    <div class="menu-item" data-title="Курстар" onclick="window.location.href='courses.html'">
+      <img src="assets/icons/courses.svg" alt="Курстар">
+      <span class="menu-text">Курстар</span>
+    </div>
+    <div class="menu-item" data-title="Блокнот" onclick="window.location.href='notebook.html'">
+      <img src="assets/icons/notebook.svg" alt="Блокнот">
+      <span class="menu-text">Блокнот</span>
+    </div>
+    <div class="menu-item" data-title="Видео сабақтар" onclick="window.location.href='video.html'">
+      <img src="assets/icons/video.svg" alt="Видео">
+      <span class="menu-text">Видео сабақтар</span>
+    </div>
+    <div class="menu-item" data-title="Профиль" onclick="window.location.href='profile/profile.html'">
+      <img src="assets/icons/profile.svg" alt="Профиль">
+      <span class="menu-text">Профиль</span>
+    </div>
+    <div class="menu-item" data-title="Мұғалімдер" onclick="window.location.href='teachers.html'">
+      <img src="assets/icons/teachers.svg" alt="Мұғалімдер">
+      <span class="menu-text">Мұғалімдер</span>
+    </div>
+    <div class="menu-item" data-title="Байланыс" onclick="window.location.href='contact.html'">
+      <img src="assets/icons/contact.png" alt="Байланыс">
+      <span class="menu-text">Байланыс</span>
+    </div>
+  </aside>
+
+  <!-- Негізгі контент -->
+  <main class="content">
+    <h1>Қош келдіңіз, QAZION платформасына!</h1>
+
+    <!-- Курстар -->
+    <section class="courses">
+      <h2>Курстар</h2>
+      <div class="cards">
+        <div class="card">HTML <button>Көру</button></div>
+        <div class="card">CSS <button>Көру</button></div>
+        <div class="card">JS <button>Көру</button></div>
+      </div>
+    </section>
+
+    <!-- Жаңалықтар -->
+    <section class="news">
+      <h2>Жаңалықтар</h2>
+      <p>Соңғы жаңалықтар: жаңа курстар, вебинарлар және пайдалы материалдар.</p>
+    </section>
+
+    <!-- Инфографика / оқу материалдары -->
+    <section class="materials">
+      <h2>Оқу материалдары</h2>
+      <p>Инфографика және оқу материалдары осы жерде орналастырылады.</p>
+    </section>
+
+    <!-- Видео сабақтар -->
+    <section class="videos">
+      <h2>Видео сабақтар</h2>
+      <p>Құрметті қолданушы, видео сабақтар әзірге қолжетімді емес. Жақында қосылады.</p>
+    </section>
+  </main>
+
+  <script src="js/script-index.js"></script>
+</body>
+</html>

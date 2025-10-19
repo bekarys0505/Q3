@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Профиль</title>
+  <link rel="stylesheet" href="css/style-profile.css">
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+</head>
+<body>
+  <!-- Particles фон -->
+  <div id="particles-js"></div>
+
+  <!-- Бүйірлік меню (өзгермейтін) -->
+  <aside class="sidebar">
+    <div class="menu-item" data-title="Басты бет" onclick="window.location.href='../index.html'">
+      <img src="../assets/icons/home.svg" alt="Басты бет">
+      <span class="menu-text">Басты бет</span>
+    </div>
+    <div class="menu-item" data-title="Курстар" onclick="window.location.href='../courses.html'">
+      <img src="../assets/icons/courses.svg" alt="Курстар">
+      <span class="menu-text">Курстар</span>
+    </div>
+    <div class="menu-item" data-title="Блокнот" onclick="window.location.href='../notebook.html'">
+      <img src="../assets/icons/notebook.svg" alt="Блокнот">
+      <span class="menu-text">Блокнот</span>
+    </div>
+    <div class="menu-item" data-title="Видео сабақтар" onclick="window.location.href='../video.html'">
+      <img src="../assets/icons/video.svg" alt="Видео">
+      <span class="menu-text">Видео сабақтар</span>
+    </div>
+    <div class="menu-item" data-title="Профиль" onclick="window.location.href='profile.html'">
+      <img src="../assets/icons/profile.svg" alt="Профиль">
+      <span class="menu-text">Профиль</span>
+    </div>
+    <div class="menu-item" data-title="Мұғалімдер" onclick="window.location.href='../teachers.html'">
+      <img src="../assets/icons/teachers.svg" alt="Мұғалімдер">
+      <span class="menu-text">Мұғалімдер</span>
+    </div>
+    <div class="menu-item" data-title="Байланыс" onclick="window.location.href='../contact.html'">
+      <img src="../assets/icons/contact.png" alt="Байланыс">
+      <span class="menu-text">Байланыс</span>
+    </div>
+  </aside>
+
+  <!-- Негізгі профиль контейнер -->
+  <div class="glass-container profile-container">
+    <h2>Профиль</h2>
+
+    <div class="profile-info">
+      <div class="avatar">
+        <img src="../assets/icons/profile.svg" alt="Аватар" id="avatar">
+      </div>
+      <div class="user-details">
+        <p>Аты: <span id="userName"></span></p>
+        <p>Тегі: <span id="userSurname"></span></p>
+        <p>Телефон: <span id="userPhone"></span></p>
+        <p>Мектеп: <span id="userSchool"></span></p>
+        <p>Сынып: <span id="userClass"></span></p>
+        <p>Tуған күні: <span id="userBirthday"></span></p>
+        <p>Email: <span id="userEmail"></span></p>
+        <button id="editBtn" class="edit-btn">Редактировать</button>
+      </div>
+    </div>
+
+    <hr>
+
+    <div class="progress-section">
+      <h3>Прогресс</h3>
+      <div class="progress-bar">
+        <label>HTML</label>
+        <div class="bar"><div class="fill" id="htmlProgress">0%</div></div>
+      </div>
+      <div class="progress-bar">
+        <label>CSS</label>
+        <div class="bar"><div class="fill" id="cssProgress">0%</div></div>
+      </div>
+      <div class="progress-bar">
+        <label>JS</label>
+        <div class="bar"><div class="fill" id="jsProgress">0%</div></div>
+      </div>
+    </div>
+
+    <hr>
+
+    <div class="badges-section">
+      <h3>Жетістіктер</h3>
+      <div class="badges" id="badgesContainer"></div>
+    </div>
+
+    <hr>
+
+    <div class="activity-section">
+      <h3>Соңғы әрекеттер</h3>
+      <p id="lastCourse"></p>
+      <p id="lastTask"></p>
+    </div>
+  </div>
+
+  <!-- Модаль редактирования -->
+  <div id="editModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>Профильді өзгерту</h3>
+      <form id="editForm">
+        <label>Аты:</label><input type="text" id="editName" required>
+        <label>Тегі:</label><input type="text" id="editSurname" required>
+        <label>Телефон:</label><input type="text" id="editPhone" required>
+        <label>Мектеп:</label><input type="text" id="editSchool" required>
+        <label>Сынып:</label><input type="text" id="editClass" required>
+        <label>Туған күні:</label><input type="text" id="editBirthday" required>
+        <label>Email:</label><input type="email" id="editEmail" required>
+        <button type="submit" class="login-btn">Сақтау</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- JS файл -->
+  <script src="../../forgot-password/firebase-config.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>
